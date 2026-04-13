@@ -1,0 +1,3 @@
+.env
+node_modules/
+dependencies/pgvector-0.8.2/

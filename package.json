@@ -1,0 +1,33 @@
+{
+  "name": "clarity",
+  "version": "1.0.0",
+  "description": "A clear view of the terrain",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Blankeye-zero/clarity.git"
+  },
+  "keywords": [
+    "static-analysis",
+    "code-health",
+    "cli"
+  ],
+  "author": "Abdur Rahman Muhammadh Iqbal",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/Blankeye-zero/clarity/issues"
+  },
+  "homepage": "https://github.com/Blankeye-zero/clarity#readme",
+  "dependencies": {
+    "@babel/parser": "^7.29.2",
+    "@babel/traverse": "^7.29.0",
+    "dotenv": "^17.4.2",
+    "glob": "^13.0.6",
+    "madge": "^8.0.0",
+    "pg": "^8.20.0"
+  }
+}
